@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174c39"><meta name="description" content="Campus canteen ordering prototype">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>CampusBite — Campus Canteen</title>
+</head>
+<body>
+<header><div class="brand"><span class="mark">CB</span><div><strong>CampusBite</strong><small>SKCET · Campus canteen</small></div></div><span id="network" class="network">Online</span></header>
+<main>
+<section class="intro"><div class="eyebrow">CANTEEN ORDERING</div><h1>What's for lunch?</h1><p>Choose your favourites and prepare your pickup order.</p><button id="install" class="install" hidden>Install app</button></section>
+<div class="tabs"><button data-tab="menu" class="active">Menu <span>🍴</span></button><button data-tab="cart">Cart <span id="count">0</span></button><button data-tab="orders">Orders <span>↗</span></button></div>
+<section id="menu" class="view"><div class="sectionhead"><h2>Today's menu</h2><span class="muted">6 items</span></div><div id="menu-list"></div></section>
+<section id="cart" class="view" hidden><div class="sectionhead"><h2>Your cart</h2><span class="muted">Pickup order</span></div><div id="cart-list"></div><div id="checkout" hidden><div class="total"><span>Total amount</span><strong id="total">₹0</strong></div><button id="place" class="primary">Save order</button><p class="note">Prototype only: orders are saved on this device and are not sent to the canteen.</p></div></section>
+<section id="orders" class="view" hidden><div class="sectionhead"><h2>Saved orders</h2><span class="muted">This device</span></div><div id="order-list"></div><p class="note">Local order history is available even without a network connection.</p></section>
+</main><footer>CampusBite · Student prototype</footer><div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body></html>
